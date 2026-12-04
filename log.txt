@@ -1,13 +1,13 @@
 LOG DES GROUPES XTREAM
 ================================================================================
-Date : 2026-11-28 07:59:11
+Date : 2026-12-04 13:55:56
 Ordre des groupes : FR, BE, CA, CND, UK, US, puis le reste
 
 ################################################################################
 # XTREAM DE BASE (TOUS LES GROUPES, SANS FILTRE)
 ################################################################################
 
-=== Xtream compte 1 (835 groupes) ===
+=== Xtream compte 1 (837 groupes) ===
   [FR] (29)
     FR| 24/7 BEIN CINEMA ᴿᴬᵂ
     FR| CANAL PLAY
@@ -229,7 +229,7 @@ Ordre des groupes : FR, BE, CA, CND, UK, US, puis le reste
     US| VICTORY+ PPV
     US| VIX+ DEPORTES
     US| WNBA PACKAGE
-  [AUTRES] (619)
+  [AUTRES] (621)
     24/7 ACTION & ADVENTURE VIP
     24/7 CARTOON VIP
     24/7 CLASSIC SHOWS VIP
@@ -243,6 +243,7 @@ Ordre des groupes : FR, BE, CA, CND, UK, US, puis le reste
     24/7 ONEPLAY
     24/7 PRIME VIDEO ᴿᴬᵂ ⁶⁰ᶠᵖˢ
     24/7 REALITY VIP
+    24/7 SCI-FI
     24/7 SHOWS VIP
     4K UHD 3840P
     AFG| AFGHANISTAN
@@ -619,6 +620,7 @@ Ordre des groupes : FR, BE, CA, CND, UK, US, puis le reste
     IR| CLUBBER PPV
     IR| IRAN
     IR| IRAN MOVIES 24/7
+    IR| IRAN ᴳᴼᴸᴰ
     IR| IRELAND
     IR| LOI PPV
     IR| NIFL PPV
@@ -896,7 +898,7 @@ XTREAM_GROUPS_EXCLUS = [
 # Xtream compte 1 - AVEC FILTRE
 ################################################################################
 
-=== GROUPES RETENUS (231) ===
+=== GROUPES RETENUS (232) ===
   [FR] (29)
     FR| 24/7 BEIN CINEMA ᴿᴬᵂ  (20 chaines)
     FR| CANAL PLAY  (11 chaines)
@@ -1026,7 +1028,7 @@ XTREAM_GROUPS_EXCLUS = [
     UK| SKYMIX DOCS  (16 chaines)
     UK| SKYMIX SERIES  (17 chaines)
     UK| SOCCER REPLAY  (108 chaines)
-    UK| SPORTS  (85 chaines)
+    UK| SPORTS  (86 chaines)
     UK| SPORTS HEVC  (46 chaines)
     UK| SUPER LEAGUE+ PPV  (6 chaines)
     UK| SUPERCROSS PPV  (3 chaines)
@@ -1112,7 +1114,7 @@ XTREAM_GROUPS_EXCLUS = [
     US| VICTORY+ PPV  (100 chaines)
     US| VIX+ DEPORTES  (20 chaines)
     US| WNBA PACKAGE  (10 chaines)
-  [AUTRES] (21)
+  [AUTRES] (22)
     AFR| AZAM NETWORK VIP  (88 chaines)
     AFR| CANAL+  (118 chaines)
     AFR| DSTV NETWORK  (157 chaines)
@@ -1128,6 +1130,7 @@ XTREAM_GROUPS_EXCLUS = [
     IR| CLUBBER PPV  (20 chaines)
     IR| IRAN  (241 chaines)
     IR| IRAN MOVIES 24/7  (21 chaines)
+    IR| IRAN ᴳᴼᴸᴰ  (240 chaines)
     IR| IRELAND  (16 chaines)
     IR| LOI PPV  (15 chaines)
     IR| NIFL PPV  (8 chaines)
