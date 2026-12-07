@@ -1,13 +1,13 @@
 LOG DES GROUPES XTREAM
 ================================================================================
-Date : 2026-12-04 13:55:56
+Date : 2026-12-07 07:10:54
 Ordre des groupes : FR, BE, CA, CND, UK, US, puis le reste
 
 ################################################################################
 # XTREAM DE BASE (TOUS LES GROUPES, SANS FILTRE)
 ################################################################################
 
-=== Xtream compte 1 (837 groupes) ===
+=== Xtream compte 1 (836 groupes) ===
   [FR] (29)
     FR| 24/7 BEIN CINEMA ᴿᴬᵂ
     FR| CANAL PLAY
@@ -151,7 +151,7 @@ Ordre des groupes : FR, BE, CA, CND, UK, US, puis le reste
     UK| VIDIO EPL PPV
     UK| VOLLEY BALL WORLD PPV
     UK| WORLD SPORTS
-  [US] (77)
+  [US] (75)
     UNITED STATES
     US| ABC NETWORK
     US| APPLE TV F1 PPV
@@ -160,8 +160,6 @@ Ordre des groupes : FR, BE, CA, CND, UK, US, puis le reste
     US| BIBLICAL/RELIGIOUS
     US| BTN+ PPV
     US| CBS NETWORK
-    US| CINEMANIA HOLLYWOOD
-    US| CINEMANIA TV SHOWS
     US| CW/MY NETWORK
     US| DAZN PPV
     US| DIRTVISION PPV
@@ -229,7 +227,7 @@ Ordre des groupes : FR, BE, CA, CND, UK, US, puis le reste
     US| VICTORY+ PPV
     US| VIX+ DEPORTES
     US| WNBA PACKAGE
-  [AUTRES] (621)
+  [AUTRES] (622)
     24/7 ACTION & ADVENTURE VIP
     24/7 CARTOON VIP
     24/7 CLASSIC SHOWS VIP
@@ -490,6 +488,7 @@ Ordre des groupes : FR, BE, CA, CND, UK, US, puis le reste
     DE| FILME UND SERIEN
     DE| GERMANY HEVC
     DE| HULU ᴿᴬᵂ
+    DE| JOYN ᴿᴬᵂ
     DE| KINDER
     DE| LEAGUES FOOTBALL PPV
     DE| MAGENTA FILME 4K
@@ -898,7 +897,7 @@ XTREAM_GROUPS_EXCLUS = [
 # Xtream compte 1 - AVEC FILTRE
 ################################################################################
 
-=== GROUPES RETENUS (232) ===
+=== GROUPES RETENUS (230) ===
   [FR] (29)
     FR| 24/7 BEIN CINEMA ᴿᴬᵂ  (20 chaines)
     FR| CANAL PLAY  (11 chaines)
@@ -1004,7 +1003,7 @@ XTREAM_GROUPS_EXCLUS = [
     UK| MONOMAX PPV  (32 chaines)
     UK| MOVIES  (68 chaines)
     UK| MOVIES HEVC  (25 chaines)
-    UK| MUSIC  (29 chaines)
+    UK| MUSIC  (30 chaines)
     UK| MXGP PPV  (31 chaines)
     UK| NATIONAL LEAGUE  (38 chaines)
     UK| NETFLIX ORIGINAL  (27 chaines)
@@ -1042,7 +1041,7 @@ XTREAM_GROUPS_EXCLUS = [
     UK| VIDIO EPL PPV  (35 chaines)
     UK| VOLLEY BALL WORLD PPV  (31 chaines)
     UK| WORLD SPORTS  (70 chaines)
-  [US] (71)
+  [US] (69)
     UNITED STATES  (261 chaines)
     US| ABC NETWORK  (218 chaines)
     US| APPLE TV F1 PPV  (21 chaines)
@@ -1051,9 +1050,7 @@ XTREAM_GROUPS_EXCLUS = [
     US| BIBLICAL/RELIGIOUS  (10 chaines)
     US| BTN+ PPV  (100 chaines)
     US| CBS NETWORK  (224 chaines)
-    US| CINEMANIA HOLLYWOOD  (61 chaines)
-    US| CINEMANIA TV SHOWS  (321 chaines)
-    US| CW/MY NETWORK  (92 chaines)
+    US| CW/MY NETWORK  (93 chaines)
     US| DAZN PPV  (100 chaines)
     US| DIRTVISION PPV  (9 chaines)
     US| DISNEY+ NETWORK  (14 chaines)
