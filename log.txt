@@ -1,13 +1,13 @@
 LOG DES GROUPES XTREAM
 ================================================================================
-Date : 2026-12-13 12:35:50
+Date : 2026-12-19 04:35:17
 Ordre des groupes : FR, BE, CA, CND, UK, US, puis le reste
 
 ################################################################################
 # XTREAM DE BASE (TOUS LES GROUPES, SANS FILTRE)
 ################################################################################
 
-=== Xtream compte 1 (833 groupes) ===
+=== Xtream compte 1 (834 groupes) ===
   [FR] (29)
     FR| 24/7 BEIN CINEMA ᴿᴬᵂ
     FR| CANAL PLAY
@@ -227,7 +227,7 @@ Ordre des groupes : FR, BE, CA, CND, UK, US, puis le reste
     US| VICTORY+ PPV
     US| VIX+ DEPORTES
     US| WNBA PACKAGE
-  [AUTRES] (619)
+  [AUTRES] (620)
     24/7 ACTION & ADVENTURE VIP
     24/7 CARTOON VIP
     24/7 CLASSIC SHOWS VIP
@@ -377,6 +377,7 @@ Ordre des groupes : FR, BE, CA, CND, UK, US, puis le reste
     ASIA | INDIA
     ASIA | INDIA EU
     ASIA | INDIA EU HEVC
+    ASIA | INDIA EU VIP
     ASIA | INDIA MOVIES
     ASIA | INDIA NEWS
     ASIA | INDIA RELIGIOUS
@@ -406,11 +407,11 @@ Ordre des groupes : FR, BE, CA, CND, UK, US, puis le reste
     BEE| FFF TV PPV
     BEE| GOBOX
     BEE| LIGUE 1+ PPV
+    BEE| MBC SHAHID SPORT
+    BEE| MBC SHAHID SPORT SERIA A
     BEE| OSN
     BEE| POST SPORT
     BEE| RAYA-WATAR
-    BEE| SHAHID BUNDESLIGA
-    BEE| SHAHID SERIA A
     BEE| SHASHA SPORT
     BEE| SOLO NETWORK
     BEE| SOLO SPORT
@@ -947,7 +948,7 @@ XTREAM_GROUPS_EXCLUS = [
     CA| FOREIGN  (66 chaines)
     CA| FRENCH  (73 chaines)
     CA| KIDS  (13 chaines)
-    CA| LOCALS  (58 chaines)
+    CA| LOCALS  (59 chaines)
     CA| OHL PPV  (13 chaines)
     CA| PRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ  (89 chaines)
     CA| QMJHL PPV  (13 chaines)
@@ -1113,7 +1114,7 @@ XTREAM_GROUPS_EXCLUS = [
     AFR| CANAL+  (118 chaines)
     AFR| DSTV NETWORK  (157 chaines)
     AFR| ETHOPIA  (8 chaines)
-    AFR| GENERAL  (388 chaines)
+    AFR| GENERAL  (387 chaines)
     AFR| MAURITIUS  (6 chaines)
     AFR| SOMALI  (21 chaines)
     CH| SWITZERLAND  (100 chaines)
