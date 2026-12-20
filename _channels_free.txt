@@ -1,7 +1,5 @@
 ### --- 3 Gratuit ---
 
-"Ciné Charme by Pluto TV" {group:"3 Gratuit"}
-"BBC Earth" {group:"3 Gratuit"}
 "BFM TV",{tvg-id:"BFMTV.fr"},{group:"3 Gratuit"}
 "LCI", "AFR| LCI","LCI HD (1080p)","LCI HD",{tvg-id:"LCI.fr"},{group:"3 Gratuit"}
 "FRANCE INFO","FR| FRANCE INFO FHD",{exact},{tvg-id:"FranceInfo.fr"},{group:"3 Gratuit"}
@@ -29,6 +27,7 @@
 "RTL 9","FR| RTL9 FHD","RTL 9 HD",{tvg-id:"RTL9.fr"},{group:"3 Gratuit"}
 "TEVA","FR| TEVA FHD",{tvg-id:"Teva.fr"},{group:"3 Gratuit"}
 "RMC Story",{tvg-id:"RMCSTORY.fr"},{group:"3 Gratuit"}
+"BBC Earth" {group:"3 Gratuit"}
 "RMC Life",{tvg-id:"Cherie25.fr"},{group:"3 Gratuit"}
 "RMC Découverte",{tvg-id:"RMCDecouverte.fr"},{group:"3 Gratuit"}
 "RMC MYSTERE",{tvg-id:"RMCMystere.fr"},{group:"3 Gratuit"}
@@ -56,18 +55,18 @@
 "Bob l'éponge" {group:"3 Gratuit"}
 "Les Schtroumpfs",{group:"3 Gratuit"}
 "Confessions Intimes" {group:"3 Gratuit"}
-
 "La Vie",{group:"3 Gratuit"}
+
 "Incroyables Fortunes",{group:"3 Gratuit"}
 "J'irai dormir chez vous","RMC J'irai dormir chez vous",{tvg-id:"BFMJiraiDormirChezVous.fr"},{exact},{group:"3 Gratuit"}
 "Enquêtes de Choc",{group:"3 Gratuit"}
 "Crimes Enquêtes Faits Divers",{group:"3 Gratuit"}
 "Pluto TV Aventure",{group:"3 Gratuit"}
-
-
 "Pluto TV Histoire",{group:"3 Gratuit"}
 
+
 "HISTOIRE","FR| HISTOIRE FHD","FR| HISTOIRE HD","FR| HISTOIRE HEVC","FR| HISTOIRE SD",{tvg-id:"Histoire.fr"},{exact},{group:"3 Gratuit"}
+
 "Mission Intervention",{group:"3 Gratuit"}
 "BFM Grands Reportages",{tvg-id:"BFMGrandsReportages.fr"},{group:"3 Gratuit"}  
 "RMC TALK INFO",{tvg-id:"RMCTalkInfo.fr"},{group:"3 Gratuit"}
@@ -77,8 +76,8 @@
 "Pluto TV Téléréalité France",{group:"3 Gratuit"}
 "Ma sorcière bien-aimée" {group:"3 Gratuit"}
 "Les Anges",{group:"3 Gratuit"}
-
 "Les Marseillais",{group:"3 Gratuit"}
+
 "Teen Mom",{group:"3 Gratuit"}
 "MTV CLASSICS",{group:"3 Gratuit"}
 "MTV Catfish",{group:"3 Gratuit"}
@@ -98,8 +97,8 @@
 "Pluto TV Paranormal",{group:"3 Gratuit"}
 "Brut",{group:"3 Gratuit"}
 "Most Haunted",{group:"3 Gratuit"}
-
 "Pêche à haut risque",{group:"3 Gratuit"}
+
 "Destination Nature",{group:"3 Gratuit"}
 "Nature Time",{group:"3 Gratuit"}
 "DRIVE TV",{group:"3 Gratuit"}
@@ -109,9 +108,9 @@
 "Tech & Co",{tvg-id:"01TV.fr"},{group:"3 Gratuit"}
 "BEIN SPORTS 1","FR| BEIN SPORTS 1 FHD","FR| BEIN SPORTS 1 HD","FR| BEIN SPORTS 1 HEVC","FR| BEIN SPORTS 1 SD","BEIN SPORT 1 FHD","BEIN SPORT 1 HD",{tvg-id:"beINSPORTS1.fr"},{group:"3 Gratuit"}
 "MyTime Movie Network",{group:"3 Gratuit"}
-
-
 "Wild Side TV",{tvg-id:"WildSideTV.fr"},{group:"3 Gratuit"}
+
+
 "The Asylum",{group:"3 Gratuit"}
 "LG 1+1" {group:"3 Gratuit"}
 "LG 1 SPOTLIGHT" {group:"3 Gratuit"}
@@ -164,6 +163,7 @@
 "Ciné Horreur by Pluto TV",{group:"3 Gratuit"}
 "Ciné 666 by Pluto TV",{group:"3 Gratuit"}
 "Téléfilms de Noël by Pluto TV" {group:"3 Gratuit"}
+"Ciné Charme by Pluto TV" {group:"3 Gratuit"}
 "Ici Radio-Canada Télé","Ici Radio-Canada Télé (1080p) [Geo-blocked]",{tvg-id:"CBVT.ca"},{group:"3 Gratuit"}
 
 
