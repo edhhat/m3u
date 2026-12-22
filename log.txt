@@ -1,13 +1,13 @@
 LOG DES GROUPES XTREAM
 ================================================================================
-Date : 2026-12-19 04:35:17
+Date : 2026-12-22 06:08:33
 Ordre des groupes : FR, BE, CA, CND, UK, US, puis le reste
 
 ################################################################################
 # XTREAM DE BASE (TOUS LES GROUPES, SANS FILTRE)
 ################################################################################
 
-=== Xtream compte 1 (834 groupes) ===
+=== Xtream compte 1 (835 groupes) ===
   [FR] (29)
     FR| 24/7 BEIN CINEMA ᴿᴬᵂ
     FR| CANAL PLAY
@@ -227,7 +227,7 @@ Ordre des groupes : FR, BE, CA, CND, UK, US, puis le reste
     US| VICTORY+ PPV
     US| VIX+ DEPORTES
     US| WNBA PACKAGE
-  [AUTRES] (620)
+  [AUTRES] (621)
     24/7 ACTION & ADVENTURE VIP
     24/7 CARTOON VIP
     24/7 CLASSIC SHOWS VIP
@@ -441,6 +441,7 @@ Ordre des groupes : FR, BE, CA, CND, UK, US, puis le reste
     CG| MONTENEGRO VIP
     CG| MONTENEGRO/CRNA GORA ⱽᴵᴾ ᴿᴬᵂ
     CHILDREN
+    CHRISTMAS
     CH| CHINA / HONGKONG
     CH| DAZN PPV
     CH| SFL PPV
