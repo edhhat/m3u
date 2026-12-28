@@ -1,13 +1,13 @@
 LOG DES GROUPES XTREAM
 ================================================================================
-Date : 2026-12-25 05:14:12
+Date : 2026-12-28 05:45:32
 Ordre des groupes : FR, BE, CA, CND, UK, US, puis le reste
 
 ################################################################################
 # XTREAM DE BASE (TOUS LES GROUPES, SANS FILTRE)
 ################################################################################
 
-=== Xtream compte 1 (835 groupes) ===
+=== Xtream compte 1 (838 groupes) ===
   [FR] (29)
     FR| 24/7 BEIN CINEMA ᴿᴬᵂ
     FR| CANAL PLAY
@@ -227,7 +227,7 @@ Ordre des groupes : FR, BE, CA, CND, UK, US, puis le reste
     US| VICTORY+ PPV
     US| VIX+ DEPORTES
     US| WNBA PACKAGE
-  [AUTRES] (621)
+  [AUTRES] (624)
     24/7 ACTION & ADVENTURE VIP
     24/7 CARTOON VIP
     24/7 CLASSIC SHOWS VIP
@@ -424,6 +424,9 @@ Ordre des groupes : FR, BE, CA, CND, UK, US, puis le reste
     BEE| THMANYAH
     BG| BULGARIA
     BG| BULGARIA ⱽᴵᴾ ᴿᴬᵂ
+    BG| GENERAL
+    BG| MOVIES
+    BG| NEWS
     BH| BOSNIA
     BH| BOSNIA ⱽᴵᴾ ᴿᴬᵂ
     BR| CRIANÇAS
@@ -913,7 +916,7 @@ XTREAM_GROUPS_EXCLUS = [
     FR| EUROSPORTS 360  (19 chaines)
     FR| FRANCE 4K  (28 chaines)
     FR| FRANCE FHD  (173 chaines)
-    FR| FRANCE HD  (198 chaines)
+    FR| FRANCE HD  (197 chaines)
     FR| FRANCE LQ  (122 chaines)
     FR| FRANCE SPORT VIP ᴿᴬᵂ  (143 chaines)
     FR| FRANCE VIP ᴿᴬᵂ  (214 chaines)
@@ -926,7 +929,7 @@ XTREAM_GROUPS_EXCLUS = [
     FR| PREMIUM PLAY  (180 chaines)
     FR| PRIME ᴿᴬᵂ ⁶⁰ᶠᵖˢ  (45 chaines)
     FR| SOCCER PPV  (201 chaines)
-    FR| SPORTS HD  (76 chaines)
+    FR| SPORTS HD  (75 chaines)
   [BE] (12)
     BE| ALGEMEEN  (56 chaines)
     BE| BELGIUM VIP ᴿᴬᵂ  (61 chaines)
@@ -1114,7 +1117,7 @@ XTREAM_GROUPS_EXCLUS = [
     AFR| AZAM NETWORK VIP  (88 chaines)
     AFR| CANAL+  (118 chaines)
     AFR| DSTV NETWORK  (157 chaines)
-    AFR| ETHOPIA  (8 chaines)
+    AFR| ETHOPIA  (9 chaines)
     AFR| GENERAL  (387 chaines)
     AFR| MAURITIUS  (6 chaines)
     AFR| SOMALI  (21 chaines)
