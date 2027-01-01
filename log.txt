@@ -1,6 +1,6 @@
 LOG DES GROUPES XTREAM
 ================================================================================
-Date : 2026-12-31 06:01:48
+Date : 2027-01-01 07:01:06
 Ordre des groupes : FR, BE, CA, CND, UK, US, puis le reste
 
 ################################################################################
@@ -1106,7 +1106,7 @@ XTREAM_GROUPS_EXCLUS = [
     US| PRIME  (675 chaines)
     US| SOCCER PPV  (201 chaines)
     US| SPECTRUM NETWORK  (59 chaines)
-    US| SPORTS NETWORK  (103 chaines)
+    US| SPORTS NETWORK  (100 chaines)
     US| STAN PPV  (100 chaines)
     US| TELEMUNDO NETWORK  (78 chaines)
     US| TENNIS CHANNEL PLUS  (100 chaines)
